@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="DM Sans, Helvetica, Arial, sans-serif">
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="200" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1a17" letter-spacing="1.5">DRIVING FORCES</text>
+  <text x="700" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1a17" letter-spacing="1.5">BARRIERS</text>
+
+  <!-- center plan -->
+  <rect x="370" y="60" width="160" height="340" rx="14" fill="#f4ece1" stroke="#7a2e2a" stroke-width="2"/>
+  <text x="450" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#7a2e2a" letter-spacing="1.2">PLAN</text>
+  <text text-anchor="middle" font-size="15" fill="#1c1a17">
+    <tspan x="450" y="212">Scale up the</tspan>
+    <tspan x="450" y="232">RTS,S/AS01E</tspan>
+    <tspan x="450" y="252">malaria vaccine</tspan>
+    <tspan x="450" y="272">into the routine</tspan>
+    <tspan x="450" y="292">health system</tspan>
+  </text>
+
+  <!-- driving forces: arrow tip at x=360, length = score*58 -->
+  <g fill="#2f6b55">
+    <polygon points="70,72 340,72 360,92 340,112 70,112"/>
+    <polygon points="128,152 340,152 360,172 340,192 128,192"/>
+    <polygon points="186,232 340,232 360,252 340,272 186,272"/>
+    <polygon points="244,312 340,312 360,332 340,352 244,352"/>
+  </g>
+  <g font-size="13.5" fill="#1c1a17">
+    <text x="62" y="97" text-anchor="end" font-weight="700" font-size="16">5</text>
+    <text x="345" y="130" text-anchor="end">Disease burden</text>
+    <text x="120" y="177" text-anchor="end" font-weight="700" font-size="16">4</text>
+    <text x="345" y="210" text-anchor="end">Vaccine effectiveness</text>
+    <text x="178" y="257" text-anchor="end" font-weight="700" font-size="16">3</text>
+    <text x="345" y="290" text-anchor="end">Stakeholder involvement</text>
+    <text x="236" y="337" text-anchor="end" font-weight="700" font-size="16">2</text>
+    <text x="345" y="370" text-anchor="end">Evidence that delivery</text>
+    <text x="345" y="387" text-anchor="end">is feasible</text>
+  </g>
+
+  <!-- barriers: arrow tip at x=540 -->
+  <g fill="#a2412b">
+    <polygon points="772,112 560,112 540,132 560,152 772,152"/>
+    <polygon points="714,192 560,192 540,212 560,232 714,232"/>
+    <polygon points="656,272 560,272 540,292 560,312 656,312"/>
+  </g>
+  <g font-size="13.5" fill="#1c1a17">
+    <text x="780" y="137" font-weight="700" font-size="16">4</text>
+    <text x="556" y="170">Cold-chain logistics</text>
+    <text x="722" y="217" font-weight="700" font-size="16">3</text>
+    <text x="556" y="250">Funding and resources</text>
+    <text x="664" y="297" font-weight="700" font-size="16">2</text>
+    <text x="556" y="330">Four-dose schedule</text>
+    <text x="556" y="347">and follow-up</text>
+  </g>
+
+  <text x="450" y="440" text-anchor="middle" font-size="15" fill="#1c1a17"><tspan font-weight="700">Decision:</tspan> Yes, potential to scale up</text>
+</svg>
